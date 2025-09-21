@@ -1,0 +1,9 @@
+This dashboard visualizes key metrics from the student_dashboard database, focusing on student performance and attendance for the internship assignment. The data source is the student_performance_report view, which aggregates each student’s average marks and attendance percentage.
+
+The bar chart on the left displays the sum of average marks for each student (by student ID). This allows for a quick comparison of academic performance among the students in the database.
+
+The table in the center lists each student's first and last name along with their attendance percentage, highlighting regularity and discipline.
+
+The pie chart on the right provides a summary of the dataset, showing the distribution of student records and marks captured in the report.
+
+Note: The original dataset does not contain a grade column. The visualizations provided cover the required analytics for marks and attendance as specified in the assignment. All charts were created in Power BI Desktop using a live connection to MySQL.
